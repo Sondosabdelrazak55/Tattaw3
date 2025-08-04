@@ -220,7 +220,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "app-1",
                             ApplicationDate = new DateTime(2025, 6, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(245),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6916),
                             HasRequiredSkills = true,
                             IsDeleted = false,
                             MotivationLetter = "I am passionate about helping children learn.",
@@ -234,7 +234,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "app-2",
                             ApplicationDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             AttachmentPath = "attachments/volunteer_cv.pdf",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(248),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6920),
                             HasRequiredSkills = true,
                             IsDeleted = false,
                             MotivationLetter = "I have prior experience in similar events.",
@@ -248,7 +248,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "app-3",
                             ApplicationDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             AttachmentPath = "attachments/volunteer_cv.pdf",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(251),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6923),
                             HasRequiredSkills = true,
                             IsDeleted = false,
                             MotivationLetter = "I have prior experience in similar events.",
@@ -262,7 +262,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "app-4",
                             ApplicationDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             AttachmentPath = "attachments/volunteer_cv.pdf",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(253),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6926),
                             HasRequiredSkills = true,
                             IsDeleted = false,
                             MotivationLetter = "I have prior experience in similar events.",
@@ -386,8 +386,8 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "org-user-1",
                             AccessFailedCount = 0,
                             City = "Cairo",
-                            ConcurrencyStamp = "ba60eaf7-38e5-497c-9f8d-db7a8899b95c",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 628, DateTimeKind.Utc).AddTicks(9712),
+                            ConcurrencyStamp = "c95d951f-ae48-4512-a6cd-17567be83b31",
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6211),
                             Email = "org@example.com",
                             EmailConfirmed = true,
                             LockoutEnabled = false,
@@ -398,7 +398,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             PhoneNumber = "01000000000",
                             PhoneNumberConfirmed = false,
                             Role = 1,
-                            SecurityStamp = "306fc745-a46e-4453-adc3-005ed5e33ed6",
+                            SecurityStamp = "d1c34094-6ebb-42b3-9e9e-1a40cbf6a731",
                             TwoFactorEnabled = false,
                             UserName = "org@example.com"
                         },
@@ -407,8 +407,8 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "vol-user-1",
                             AccessFailedCount = 0,
                             City = "Assiut",
-                            ConcurrencyStamp = "45994353-f2cf-4197-bd2b-b502a6a7c3f6",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 628, DateTimeKind.Utc).AddTicks(9905),
+                            ConcurrencyStamp = "d105608d-300b-4c3b-bcb3-1be8eda1dcc1",
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6484),
                             Email = "volunteer@example.com",
                             EmailConfirmed = true,
                             LockoutEnabled = false,
@@ -419,7 +419,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             PhoneNumber = "01111111111",
                             PhoneNumberConfirmed = false,
                             Role = 0,
-                            SecurityStamp = "63cb78ae-2f58-405f-88ea-2d6a962d7ac7",
+                            SecurityStamp = "e3274a3d-a64c-4b49-83b0-f44296eb7ce9",
                             TwoFactorEnabled = false,
                             UserName = "volunteer@example.com"
                         });
@@ -506,7 +506,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         new
                         {
                             Id = "cat-edu-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(1),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6652),
                             Description = "Educational programs and initiatives",
                             Icon = "education.png",
                             IsDeleted = false,
@@ -578,7 +578,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "cert-1",
                             CertificateNumber = "CERT-2025-001",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(335),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7125),
                             IsDeleted = false,
                             IsVerified = true,
                             IssueDate = new DateTime(2025, 6, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -593,7 +593,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "cert-2",
                             CertificateNumber = "CERT-2025-001",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(338),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7129),
                             IsDeleted = false,
                             IsVerified = true,
                             IssueDate = new DateTime(2025, 6, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -695,6 +695,9 @@ namespace Tatawwa3.Infrastructure.Migrations
 
                     b.Property<bool>("IsRead")
                         .HasColumnType("bit");
+
+                    b.Property<string>("JoinRecuestId")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Message")
                         .IsRequired()
@@ -841,7 +844,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "org-profile-1",
                             City = "minya",
                             CommercialRegistration = "REG123456",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 628, DateTimeKind.Utc).AddTicks(9859),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6326),
                             IsBanned = false,
                             IsDeactivationRequested = false,
                             IsDeleted = false,
@@ -907,7 +910,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "participation-1",
                             ApplicationID = "app-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(288),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7051),
                             FirstCheckIn = new DateTime(2025, 6, 10, 9, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDeleted = false,
                             LastCheckOut = new DateTime(2025, 6, 12, 17, 0, 0, 0, DateTimeKind.Unspecified),
@@ -920,7 +923,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "participation-2",
                             ApplicationID = "app-2",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(291),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7055),
                             FirstCheckIn = new DateTime(2025, 6, 15, 10, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDeleted = false,
                             LastCheckOut = new DateTime(2025, 6, 15, 18, 0, 0, 0, DateTimeKind.Unspecified),
@@ -933,7 +936,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "participation-3",
                             ApplicationID = "app-3",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(294),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7058),
                             FirstCheckIn = new DateTime(2025, 6, 10, 9, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDeleted = false,
                             LastCheckOut = new DateTime(2025, 6, 12, 17, 0, 0, 0, DateTimeKind.Unspecified),
@@ -946,7 +949,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "participation-4",
                             ApplicationID = "app-4",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(296),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(7062),
                             FirstCheckIn = new DateTime(2025, 6, 10, 9, 0, 0, 0, DateTimeKind.Unspecified),
                             IsDeleted = false,
                             LastCheckOut = new DateTime(2025, 6, 12, 17, 0, 0, 0, DateTimeKind.Unspecified),
@@ -1118,8 +1121,8 @@ namespace Tatawwa3.Infrastructure.Migrations
                             Id = "team-001",
                             CategoryId = "cat-edu-1",
                             City = "Cairo",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(42),
-                            CreationDate = new DateTime(2025, 7, 1, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(31),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6709),
+                            CreationDate = new DateTime(2025, 7, 4, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6697),
                             Description = "Team responsible for organizing educational initiatives.",
                             InternalNotes = "Priority team for large campaigns",
                             IsDeleted = false,
@@ -1177,9 +1180,9 @@ namespace Tatawwa3.Infrastructure.Migrations
                         new
                         {
                             Id = "member-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(82),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6764),
                             IsDeleted = false,
-                            JoinDate = new DateTime(2025, 7, 11, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(78),
+                            JoinDate = new DateTime(2025, 7, 14, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6761),
                             Role = "Leader",
                             Status = 1,
                             TeamID = "team-1",
@@ -1360,15 +1363,15 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "opp-1",
                             CategoryID = "cat-edu-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(169),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6817),
                             Description = "Help young children learn basic English skills.",
-                            EndDate = new DateTime(2025, 8, 25, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(167),
+                            EndDate = new DateTime(2025, 8, 28, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6815),
                             Image = "english-teaching.png",
                             IsDeleted = false,
                             Location = "Cairo",
                             OrganizationID = "org-user-1",
                             RequiredVolunteers = 10,
-                            StartDate = new DateTime(2025, 7, 26, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(166),
+                            StartDate = new DateTime(2025, 7, 29, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6814),
                             Status = 1,
                             Title = "Teaching Kids English"
                         },
@@ -1376,15 +1379,15 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "opp-2",
                             CategoryID = "cat-edu-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(174),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6823),
                             Description = "Lead a reading club for teenagers.",
-                            EndDate = new DateTime(2025, 8, 10, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(172),
+                            EndDate = new DateTime(2025, 8, 13, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6822),
                             Image = "reading-club.png",
                             IsDeleted = false,
                             Location = "Assiut",
                             OrganizationID = "org-user-1",
                             RequiredVolunteers = 5,
-                            StartDate = new DateTime(2025, 7, 21, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(172),
+                            StartDate = new DateTime(2025, 7, 24, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6821),
                             Status = 1,
                             Title = "Reading Club Facilitator"
                         },
@@ -1392,15 +1395,15 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "opp-3",
                             CategoryID = "cat-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(178),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6828),
                             Description = "Teach basic coding to children in underserved communities.",
-                            EndDate = new DateTime(2025, 8, 5, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(176),
+                            EndDate = new DateTime(2025, 8, 8, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6826),
                             Image = "coding-kids.png",
                             IsDeleted = false,
                             Location = "Jeddah",
                             OrganizationID = "org-user-1",
                             RequiredVolunteers = 15,
-                            StartDate = new DateTime(2025, 7, 26, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(175),
+                            StartDate = new DateTime(2025, 7, 29, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6825),
                             Status = 1,
                             TeamId = "team-1",
                             Title = "Coding for Kids"
@@ -1409,15 +1412,15 @@ namespace Tatawwa3.Infrastructure.Migrations
                         {
                             Id = "opp-4",
                             CategoryID = "cat-edu-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(183),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6832),
                             Description = "Teach basic coding to adults in underserved communities.",
-                            EndDate = new DateTime(2025, 8, 5, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(181),
+                            EndDate = new DateTime(2025, 8, 8, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6831),
                             Image = "coding-kids.png",
                             IsDeleted = false,
                             Location = "Assiut",
                             OrganizationID = "org-user-1",
                             RequiredVolunteers = 15,
-                            StartDate = new DateTime(2025, 7, 26, 21, 20, 38, 629, DateTimeKind.Utc).AddTicks(181),
+                            StartDate = new DateTime(2025, 7, 29, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6830),
                             Status = 1,
                             TeamId = "cf0cf8e1-5a62-4315-9c90-3f8b727b8251",
                             Title = "programing"
@@ -1488,7 +1491,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         new
                         {
                             Id = "vol-user-1",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 628, DateTimeKind.Utc).AddTicks(9945),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6565),
                             Interests = "[\"Education\",\"Health\"]",
                             IsBanned = false,
                             IsDeleted = false,
@@ -1501,7 +1504,7 @@ namespace Tatawwa3.Infrastructure.Migrations
                         new
                         {
                             Id = "vol_prof2",
-                            CreatedAt = new DateTime(2025, 7, 16, 21, 20, 38, 628, DateTimeKind.Utc).AddTicks(9972),
+                            CreatedAt = new DateTime(2025, 7, 19, 0, 31, 57, 461, DateTimeKind.Utc).AddTicks(6610),
                             Interests = "[\"Education\",\"Health\"]",
                             IsBanned = false,
                             IsDeleted = false,

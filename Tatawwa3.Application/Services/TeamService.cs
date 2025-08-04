@@ -23,13 +23,18 @@ namespace Tatawwa3.Application.Services
         private readonly Tatawwa3DbContext _tatawwa3DbContext;
         private readonly ITeamRepository _teamRepository;
         private readonly IMapper _mapper;
+        private readonly IGeneric<VolunteerProfile> _volunteerRepo;
+        private readonly INotificationService _notificationService;
 
         public TeamService(
             IGeneric<Team> teamRepo,
             IGeneric<JoinRequest> joinRequestRepo,
             Tatawwa3DbContext tatawwa3DbContext,
             ITeamRepository teamRepository,
-            IMapper mapper
+            IMapper mapper,
+            IGeneric<VolunteerProfile> volunteerRepo,
+            INotificationService notificationService
+
 
         )
         {
@@ -38,14 +43,53 @@ namespace Tatawwa3.Application.Services
             _tatawwa3DbContext = tatawwa3DbContext;
             _teamRepository = teamRepository;
             _mapper = mapper;
+            _volunteerRepo = volunteerRepo;
+            _notificationService = notificationService;
         }
 
         public async Task<List<GetTeamaDto>> GetAllTeamsAsync()
         {
-            var query = _teamRepository.GetAllTeams()
-              .ProjectTo<GetTeamaDto>(_mapper.ConfigurationProvider);
-            return await query.ToListAsync();
+            var teams = await _tatawwa3DbContext.Teams
+                .Include(t => t.Category)
+                .Include(t => t.Organization)
+                .Select(team => new GetTeamaDto
+                {
+                    Id = team.Id,
+                    Name = team.Name,
+                    Description = team.Description,
+                    City = team.City,
+                    CategoryName = team.Category != null ? team.Category.Name : null,
+                    OrganizationName = team.Organization != null ? team.Organization.OrganizationName : null,
+                    CurrentMembersCount = _tatawwa3DbContext.JoinRequests
+                        .Count(j => j.TeamId == team.Id
+                                    && j.Status == RequestStatus.Accepted
+                                    && !j.IsDeleted)
+                })
+                .ToListAsync();
+
+            return teams;
         }
+
+
+
+
+        //public async Task<List<GetTeamaDto>> GetAllTeamsAsync()
+        //{
+        //    var teams = await _tatawwa3DbContext.Teams
+        //        .Select(team => new GetTeamaDto
+        //        {
+        //            Id = team.Id,
+        //            Name = team.Name,
+        //            MaxNumberOfVolunteers = team.MaxNumberOfVolunteers,
+
+        //            // عدد الأعضاء الفعليين (طلبات انضمام مقبولة)
+        //            CurrentMembersCount = _tatawwa3DbContext.JoinRequests
+        //                .Count(jr => jr.TeamId == team.Id && jr.Status == RequestStatus.Accepted)
+        //        })
+        //        .ToListAsync();
+
+        //    return teams;
+        //}
 
         public async Task<TeamDetailsDto> GetTeamDetailsAsync(string teamId)
         {
@@ -91,6 +135,31 @@ namespace Tatawwa3.Application.Services
 
             _joinRequestRepo.Add(newRequest);
             await _joinRequestRepo.SaveChangesAsync();
+
+            var team = await _teamRepo
+           .GetQueryable()
+            .Include(t => t.Organization)
+            .ThenInclude(o => o.User)
+           .FirstOrDefaultAsync(t => t.Id == dto.TeamId);
+
+
+
+            if (team != null && team.Organization?.User != null)
+            {
+                var volunteer = await _volunteerRepo.FirstOrDefaultAsync(v => v.Id == volunteerId);
+                var volunteerName = volunteer?.User?.FullName ?? "متطوع";
+
+                string message = $"قام {volunteerName} بطلب الانضمام إلى الفريق: {team.Name}";
+
+                await _notificationService.SendNotificationAsync(
+                    
+                    userId: team.Organization.User.Id,
+                    title: "📥 طلب انضمام الى فريق",
+                    message: message,
+                    joinRecuestId: newRequest.Id
+
+                );
+            }
         }
         public async Task<List<GetTeamaDto>> GetTeamsByNameAsync(string name)
         {
@@ -210,6 +279,7 @@ namespace Tatawwa3.Application.Services
             return isAccepted ? "تم قبول المتطوع في الفريق" : "تم رفض الطلب";
         }
 
+       
 
 
 
